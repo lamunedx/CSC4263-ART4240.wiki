@@ -1,5 +1,3 @@
-Welcome to the CSC4263-ART4240 wiki!
-
 Dance Battle (working title) is a multiplayer rhythm-base fighting game.
 
 #### Team Members:
