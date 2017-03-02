@@ -10,7 +10,7 @@ Team Members
 
 Resources
 ---------
-- Game Layout
+- [Game Layout](https://github.com/lamunedx/CSC4263-ART4240/wiki/Game-Layout)
 - Game Mechanics
 - Release Notes
 - Tutorials
