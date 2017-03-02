@@ -10,6 +10,7 @@ Team Members
 
 Resources
 ---------
+- [Concept Design](https://github.com/lamunedx/CSC4263-ART4240/blob/master/story%20board.PDF)
 - [Game Layout](https://github.com/lamunedx/CSC4263-ART4240/wiki/Game-Layout)
 - Game Mechanics
 - Release Notes
