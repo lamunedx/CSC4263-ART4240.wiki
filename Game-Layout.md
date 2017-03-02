@@ -2,4 +2,10 @@ The game will be broken down to three major screen components; the main menu, se
 
 Main Menu
 ---------
-The main menu will serve as the main entry point to the game as well as the settings of the game
+The main menu will largely serve as the entry point to the game.
+
+Settings
+--------
+
+Game
+----
