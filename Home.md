@@ -3,8 +3,8 @@ Dance Battle (working title) is a 2D Unity-base game. It is a rhythm-base fighti
 Resources
 ---------
 - [Concept Design](https://github.com/lamunedx/CSC4263-ART4240/blob/master/story%20board.PDF)
-- [Game Layout](https://github.com/lamunedx/CSC4263-ART4240/wiki/Game-Layout)
-- Game Mechanics
+- [Game Overview] (https://github.com/lamunedx/CSC4263-ART4240/wiki/Game-Overview)
+- Gameplay & Mechanics 
 - Release Notes
 - Tutorials
 - Gallery/Examples
