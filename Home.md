@@ -4,7 +4,8 @@ Resources
 ---------
 - [Concept Design](https://github.com/lamunedx/CSC4263-ART4240/blob/master/story%20board.PDF)
 - [Game Overview] (https://github.com/lamunedx/CSC4263-ART4240/wiki/Game-Overview)
-- Gameplay & Mechanics 
+- [Gameplay & Mechanics]  (https://github.com/lamunedx/CSC4263-ART4240/wiki/Gameplay-&-Mechanics)
+- [Storyline & Characters] (https://github.com/lamunedx/CSC4263-ART4240/wiki/Storyline-&-Characters)
 - Release Notes
 - Tutorials
 - Gallery/Examples
