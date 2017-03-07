@@ -9,57 +9,67 @@ Team
 
 Detailed Schedule
 ---
-###Week 1
-
-3/7 - (Meeting)  && 3/9 - (Meeting)
-
+###Week 1 : 3/7 
+- (Meeting)  && 3/9 - (Meeting)
 
 Guang && Wilson
+
 Use example sprites and make animations
+
 Start coding health bar
+
 Main Menu: Start to character selection, credits 
 
 Sandeep
+
 Movement Input and physics (you can use a box)
+
 Make it is able to move
 
 Mahdi
+
 Music synchronization
 
 Doris
+
 Create a character
+
 Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
-###Week 2
+###Week 2 
+- 3/14 - (Meeting) && 3/16 - (Meeting)
 
-3/14 - (Meeting) && 3/16 - (Meeting)
+Doris
 
-Artist:
 Second character
+
 Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
 End of Week Goal: Have a functioning fighting game
 
 ###Week 3
-
-3/21 - (Meeting) &&  3/23 - (Meeting)
+- 3/21 - (Meeting) &&  3/23 - (Meeting)
 
 ###Week 4
+: 3/28 - (Meeting) && 3/30 - (Meeting)
 
-3/28 - (Meeting) && 3/30 - (Meeting)
 End of Week Goal:
 
-Week 5
+###Week 5
  4/4 - (Meeting) && 4/6 - (Meeting)
-	  End of Week Goal:
 
-Week 6
+End of Week Goal:
+
+###Week 6
+
 Spring Break, Do as you please
 
-Week 7
-4/18 - (Meeting) && 4/20 - (Meeting)
-	  End of Week Goal:
+###Week 7
+ : 4/18 - (Meeting) && 4/20 - (Meeting)
 
-Week 8
- 4/25 - (Meeting) && 4/27 - (Meeting)
-	  End of Week Goal:
+End of Week Goal:
+
+###Week 8
+ : 4/25 - (Meeting) && 4/27 - (Meeting)
+
+End of Week Goal:
