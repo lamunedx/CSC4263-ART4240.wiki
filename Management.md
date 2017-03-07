@@ -13,27 +13,27 @@ Detailed Schedule
 
 Guang && Wilson
 
-Use example sprites and make animations
+- Use example sprites and make animations
 
-Start coding health bar
+- Start coding health bar
 
-Main Menu: Start to character selection, credits 
+- Main Menu: Start to character selection, credits 
 
 Sandeep
 
-Movement Input and physics (you can use a box)
+- Movement Input and physics (you can use a box)
 
-Make it is able to move
+- Make it is able to move
 
 Mahdi
 
-Music synchronization
+- Music synchronization
 
 Doris
 
-Create a character
+- Create a character
 
-Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
+- Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
 ###Week 2 : 3/14 - (Meeting) && 3/16 - (Meeting)
 
