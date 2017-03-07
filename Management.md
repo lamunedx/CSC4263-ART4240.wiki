@@ -9,7 +9,7 @@ Team
 
 Detailed Schedule
 ---
-Week 1
+###Week 1
 
 3/7 - (Meeting)  && 3/9 - (Meeting)
 
@@ -30,25 +30,24 @@ Doris
 Create a character
 Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
-Week 2
- 3/14 - (Meeting) && 3/16 - (Meeting)
+###Week 2
+
+3/14 - (Meeting) && 3/16 - (Meeting)
 
 Artist:
 Second character
 Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
+End of Week Goal: Have a functioning fighting game
 
-	  End of Week Goal: Have a functioning fighting game
+###Week 3
 
-Week 3
- 3/21 - (Meeting) &&  3/23 - (Meeting)
+3/21 - (Meeting) &&  3/23 - (Meeting)
 
+###Week 4
 
-
-Week 4
- 3/28 - (Meeting) && 3/30 - (Meeting)
-	  End of Week Goal:
-
+3/28 - (Meeting) && 3/30 - (Meeting)
+End of Week Goal:
 
 Week 5
  4/4 - (Meeting) && 4/6 - (Meeting)
