@@ -10,7 +10,10 @@ Team
 Detailed Schedule
 ---
 Week 1
- 3/7 - (Meeting)  && 3/9 - (Meeting)
+
+3/7 - (Meeting)  && 3/9 - (Meeting)
+
+
 Guang && Wilson
 Use example sprites and make animations
 Start coding health bar
