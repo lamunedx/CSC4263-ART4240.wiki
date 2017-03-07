@@ -1,8 +1,13 @@
 1. Gameplay 
 ---
+* The concept of the game is that you are given a song with a certain beat per minute (BPM) and that you have to put in your fighting moves at those inputs. You can move and block at any time. 
+* You and the enemy both have a health bar and can be damaged by each other depending on whether or not your moves connect.  
+
 Controls:
 
 1. Keyboard controls 
+
+         The keys we would be: arrow keys and hitting keys are q,w,e,r (subject to change) or with controller keys
 
 2. controller controls (Arrangement for two player controls)
 
