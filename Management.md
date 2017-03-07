@@ -39,11 +39,11 @@ Doris
 
 Doris
 
-Second character
+- Second character
 
-Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
+- Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
-End of Week Goal: Have a functioning fighting game
+- End of Week Goal: Have a functioning fighting game
 
 ###Week 3 : 3/21 - (Meeting) &&  3/23 - (Meeting)
 
