@@ -1,17 +1,14 @@
 Game Aesthetics & User Interface
----
+================================
 
-**Start screen** 
-  
- Start
+Start Screen
+------------
+- Start: this will transition to the character selection screen
+- Credits: this will show the people who worked on the game (note: Guang didn't do shit)
+- Settings (optional stuff)
 
-   Player changes
-
-   Credits
-
-   Maybe settings
-
-**Gameplay screen**
+Character Selection Screen
+--------------------------
 
    Game UI 
 
