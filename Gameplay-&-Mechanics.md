@@ -15,7 +15,15 @@ Controls:
 ---
 * Physics
 * Movement 
+  1. punch
+  2. Kick
+  3. block
+  4. Front
+  5. Back
+  6. Dodge
 * Lights 
+  1. Disco background lights
+
 * Objects
 * Enemies
 * Actions
