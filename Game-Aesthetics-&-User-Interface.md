@@ -1,4 +1,4 @@
-This section will outline the graphical user interface of the game
+This section will outline the graphical user interface of the game and how the game will roughly look
 
 Start Screen
 ------------
@@ -9,13 +9,12 @@ This is entry point to the game for the users, from here the users will be prese
 
 Character Selection Screen
 --------------------------
-This is the starting point of the actual game, the users will select their character that they want to play with
-   Game UI 
+This is the starting point of the actual game, the users will select their character that they want to play with. Once the users are done with their character selection, the game will transition to the game screen.
 
-   Where the actions take place
+Game Screen
+-----------
+The actual game
 
-**End screen**
-
-   Winner
-
-   Credits again maybe
+End screen
+----------
+- Winner display
