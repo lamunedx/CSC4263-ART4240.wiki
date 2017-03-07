@@ -15,6 +15,8 @@ Game Screen
 -----------
 The actual game
 
+![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Gamedesign.png)
+
 End screen
 ----------
 - Winner display
