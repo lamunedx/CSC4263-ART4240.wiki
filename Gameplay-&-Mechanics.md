@@ -1,5 +1,9 @@
 1. Gameplay 
 ---
+Controls:
+1. Keyboard controls 
+2. controller controls (Arrangement for two player controls)
+
 2. Mechanics
 ---
 * Physics
