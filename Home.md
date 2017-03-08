@@ -1,4 +1,5 @@
-Welcome to our dank wiki page!
+Welcome to our wiki page!  
+This is actually a game design document that outlines everything about our game. Enjoy!
 
 Resources
 ---------
