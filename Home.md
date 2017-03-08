@@ -1,4 +1,4 @@
-Welcome to our wiki page! This is actually a game design document that outlines everything about our game. Enjoy!
+Welcome to our wiki page! This wiki page outlines everything about our game. Enjoy!
 
 Resources
 ---------
