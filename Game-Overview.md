@@ -4,7 +4,7 @@ Dance Battle (working title) is a 2D Unity-base game. It is a rhythm-base fighti
 
 Mission Statement
 -----------------
-We want to pass this class. 
+Defeat an enemy to win. 
 
 Genre
 -----
