@@ -30,6 +30,10 @@ Controls:
 
 3. Screen Flow
 ---
+Main Menu >> Character selection screen >> resume >> Play
+Play Screen >> Press Escape to pause the game which will take user to main menu
+Game Over screen >> Game status screen
+
 4. Replaying & Saving
 ---
 5. Finishing the Game
