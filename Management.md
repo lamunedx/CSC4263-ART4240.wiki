@@ -5,8 +5,7 @@ Team
 *     Sandeep: Lead Programmer
 *     Mahdi: Programmer/Level Designer
 *     Wilson: Programmer/Documentation
-*     Guang: Programmer/Music Producer
-
+*     Guang: Programmer/Artist assistent
 Detailed Schedule
 ---
 ###Week 1 : 3/7 (Meeting)  && 3/9 - (Meeting)
@@ -39,13 +38,26 @@ Doris
 
 Doris
 
-- Second character
+- Finish a character
 
 - Give character basic movements : Move forward, Move Backward, Crouch, Jump, Punch, Kick
 
 - End of Week Goal: Have a functioning fighting game
 
 ###Week 3 : 3/21 - (Meeting) &&  3/23 - (Meeting)
+- Mid-Critique 
+
+- Finish a character and make background
+
+- Make the opposite player and different keys
+
+- Make Attack animation
+
+- Make health bar and decreasing in health
+
+- Music synchronization and connecting with attacks 
+
+- End of Week Goal: Have a functioning fighting game
 
 ###Week 4 : 3/28 - (Meeting) && 3/30 - (Meeting)
 
