@@ -1,7 +1,7 @@
 Team 
 ---
 
-*     Doris: Team Leader/Artist
+*     Doris: Team Leader/Artist/ Music Producer
 *     Sandeep: Lead Programmer
 *     Mahdi: Programmer/Level Designer
 *     Wilson: Programmer/Documentation
