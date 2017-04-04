@@ -60,21 +60,29 @@ Doris
 - End of Week Goal: Have a functioning fighting game
 
 ###Week 4 : 3/28 - (Meeting) && 3/30 - (Meeting)
+- Re-implement game with Doris' Sprites
 
-End of Week Goal:
+- End of Week Goal: Re-implement game with Doris' Sprites
 
 ###Week 5 : 4/4 - (Meeting) && 4/6 - (Meeting)
+- Re-implement game with Doris' Sprite
 
-End of Week Goal:
+- Finish Basic movements for sprites
+
+- Smooth out character movements
+
+- Work on character selection: test using one of the characters, and some shapes
+
+- End of Week Goal: More of Doris' Sprites, and smooth out character movements
 
 ###Week 6
 
 Spring Break, Do as you please
 
 ###Week 7 : 4/18 - (Meeting) && 4/20 - (Meeting)
-
-End of Week Goal:
+- 
+- End of Week Goal:
 
 ###Week 8 : 4/25 - (Meeting) && 4/27 - (Meeting)
 
-End of Week Goal:
+- End of Week Goal:
