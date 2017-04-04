@@ -73,6 +73,18 @@ Doris
 
 - Work on character selection: test using one of the characters, and some shapes
 
+- Add Punching and Kicking
+
+- Add Health Bar and Timer
+
+- Add Damage Levels
+
+- Add Blocking?
+
+- Finish Music Synchronization with character attacks
+
+- Adjust Target appearance and disappearance rate. 
+
 - End of Week Goal: More of Doris' Sprites, and smooth out character movements
 
 ###Week 6
