@@ -1,10 +1,6 @@
 Storyline & Characters 
 ---
 
-Minimum at least a girl and a guy for the game.The storyline is not yet concrete. 
-The girl and the man met and started fighting to decide which genre is the best. 
+A boy character with Block, Crouch, idle, jump, kick, punch, duck, walking animations.
 
-
-Characters would be a girl and a guy at the beginning. The game would be centered around the theme of different types of dancers.
-
-![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Documents/Fighting%20Sprites%20Demo.png)
+![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/Characters/Char1/rBoyIdle1.png)
