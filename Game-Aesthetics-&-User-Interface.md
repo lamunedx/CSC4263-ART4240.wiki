@@ -6,7 +6,7 @@ Level Design & Tools
 - All the art assets were created using Adobe Photoshop or Paint Tool Sai.
 - The Music and Sounds of the game are created using our own voice in using Audacity and musics in Sountrack.com.
 
-# 1. Start Screen
+## 1. Start Screen
 --------------------
 This is an entry point to the game for the users, from here the users will be presented with the following options:  
 - Start: this will transition to the character selection screen
