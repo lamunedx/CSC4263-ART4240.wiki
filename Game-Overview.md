@@ -10,7 +10,7 @@ Defeat an enemy to win.
 
 Genre
 -----
-This game is the combination of rhythm game and fighting combat game.
+Originally, the game is spposed to be the combination of rhythm game and fighting combat game. Because of the time restraint, we decided to only focus on a basic fighting game. 
 
 This a fighting game.
 
