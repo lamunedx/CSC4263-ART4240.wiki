@@ -27,10 +27,12 @@ Controls:
 2. Mechanics
 ---
 * Physics
+
+
 * Movement 
-  1. punch
+  1. Punch
   2. Kick
-  3. block
+  3. Block
   4. Front
   5. Back
   6. Dodge
