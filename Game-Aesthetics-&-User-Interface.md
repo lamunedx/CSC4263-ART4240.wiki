@@ -25,7 +25,7 @@ The actual game where you will be fighting. There are 90 sec to each fight. The 
 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/GameScene.png)
 
-4. End screen
-----------
+4. Ending Screen
+-----------
 - Winner will display: you can replay the game or go back to the main menu from here. 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/EndScene.png)
