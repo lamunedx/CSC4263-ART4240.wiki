@@ -93,8 +93,8 @@ Spring Break, Do as you please
 
 ###Week 7 : 4/18 - (Meeting) && 4/20 - (Meeting)
 - 
-- End of Week Goal:
+- End of Week Goal: Have everything connected including the start pages with the main fighting screen. Fix any errors that comes in between and any unwanted stuff from the scenes. Have the animation completely smoothed out and add sounds into the scenes. 
 
 ###Week 8 : 4/25 - (Meeting) && 4/27 - (Meeting)
 
-- End of Week Goal:
+- End of Week Goal:Everything should be done and ready to present at this point. Any problems must be fixed and we must prepare to present to the class. Meet up sometime to practice the presentation. 
