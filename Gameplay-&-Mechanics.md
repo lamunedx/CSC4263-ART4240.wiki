@@ -9,7 +9,18 @@ Controls:
 
 1. Keyboard controls 
 
-         The keys we would be: arrow keys and hitting keys are q,w,e,r (subject to change) or with controller keys
+          Player 1:            Player 2:
+          Backward --> A       --> Left arrow
+          Forward  --> D       --> Right arrow
+          Crouch--> S          --> Down arrow
+          Left Punch --> E     --> K
+          Right Punch --> R    --> J
+          Kick --> F           --> O
+          Block --> Q          --> L
+
+
+
+
 
 2. controller controls (Arrangement for two player controls)
 
