@@ -9,5 +9,4 @@ Resources
 - [Concept Design Document](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Documents/Story%20Board%20v2.PDF)
 - [Management](https://github.com/lamunedx/CSC4263-ART4240/wiki/Management)
 - [Release Notes]()
-- [Tutorials]()
 - [Gallery/Examples]()
