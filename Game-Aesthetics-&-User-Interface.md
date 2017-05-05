@@ -2,10 +2,10 @@ This section will outline the graphical user interface of the game and how the g
 
 Start Screen
 ------------
-This is entry point to the game for the users, from here the users will be presented with the following options:  
+This is an entry point to the game for the users, from here the users will be presented with the following options:  
 - Start: this will transition to the character selection screen
-- Credits: this will show the people who worked on the game (note: Guang didn't do shit)
-- Settings: this is where the users will be able to modify their gameplay experience accordingly to their taste
+- Credits: this will show the people who worked on the game
+- Settings: this is where the users will be able to modify their gameplay experience accordingly to their taste(this is not in scope for this project)
 
 Character Selection Screen
 --------------------------
