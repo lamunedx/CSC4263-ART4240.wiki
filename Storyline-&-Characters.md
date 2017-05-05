@@ -8,6 +8,7 @@ The boy character can use the skills Block, Crouch, idle, jump, kick, left and r
 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/Characters/Char1/rBoyIdle1.png)
 
+
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/Characters/Char1/rBoyKickLeft2.png)
 
 
@@ -18,3 +19,7 @@ The boy character can use the skills Block, Crouch, idle, jump, kick, left and r
 
 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/Characters/Char1/rBoyKickLeft5.png)
+
+
+Second Player
+![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/Player2/P2Idle/P2Idle1.png)
