@@ -20,13 +20,13 @@ This is an entry point to the game for the users, from here the users will be pr
 This is the starting point of the actual game, the users will select their character that they want to play with. There are locked characters for the anticipation of adding more characters, but at the moment we only have 2 characters made. Once the users are done with their character selection, the game will transition to the game screen.
 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/CharacterSelection.png)
-3. Game Screen
------------
+## 3. Game Screen
+
 The actual game where you will be fighting. There are 90 sec to each fight. The players must KO the enermy or give more damage by the end of the timer in order to win the game. If in any circumstances players health bar was reduced the same amount, the game will be tied. 
 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/GameScene.png)
 
-4. Ending Screen
----------------
+## 4. Ending Screen
+
 - Winner will display: you can replay the game or go back to the main menu from here. 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/EndScene.png)
