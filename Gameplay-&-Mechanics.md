@@ -10,17 +10,23 @@ Controls:
 
 1. Keyboard controls 
 
-          Player 1:            Player 2:
-          Backward --> A       --> Left arrow
-          Forward  --> D       --> Right arrow
-          Crouch--> S          --> Down arrow
-          Left Punch --> E     --> K
-          Right Punch --> R    --> J
-          Kick --> F           --> O
-          Block --> Q          --> L
-
-2. Controller controls (Arrangement for two player controls)
-
+          Player 1:                     Player 2:
+          Backward --> A                --> Left arrow
+          Forward  --> D                --> Right arrow
+          Crouch--> S                   --> Down arrow
+          Jump --> Space                --> Keypad Enter
+          Left Punch --> E              --> K
+          Right Punch --> R             --> J
+          Kick --> F                    --> O
+          Block --> Q                   --> L
+          UpperCut --> Hold W, Press E  --> Hold up Arrow, Press K
+2. Xbox Controller controls (Arrangement for two player controls)
+         Movement --> Left Joy Stick
+         Jump --> Y
+         Kick --> B
+         Left Punch --> A
+         Right Punch --> X
+         Upper Cut --> Hold Up Direction + A
 2. Mechanics
 ---
 * Physics
