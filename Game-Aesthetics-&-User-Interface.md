@@ -1,5 +1,7 @@
 This section will outline the graphical user interface of the game and how the game will roughly look. The styles of artwork were inpired by the 80s theme for it's futuristic look and it's simplistic yet beautiful backgounds. 
 
+Level Design: 
+
 Start Screen
 ------------
 This is an entry point to the game for the users, from here the users will be presented with the following options:  
