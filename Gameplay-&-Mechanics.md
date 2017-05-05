@@ -18,17 +18,14 @@ Controls:
           Kick --> F           --> O
           Block --> Q          --> L
 
-
-
-
-
-2. controller controls (Arrangement for two player controls)
+2. Controller controls (Arrangement for two player controls)
 
 2. Mechanics
 ---
 * Physics
+Players have punch collider and kick colliders as capsule colliders in Unity. 
 
-
+* Game controller
 * Movement 
   1. Punch
   2. Kick
