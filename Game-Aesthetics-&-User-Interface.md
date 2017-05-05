@@ -5,8 +5,9 @@ Level Design & Tools
 - This game was created using Unity.
 - All the art assets were created using Adobe Photoshop or Paint Tool Sai.
 - The Music and Sounds of the game are created using our own voice in using Audacity and musics in Sountrack.com.
-**1. Start Screen**
-**------------**
+
+1. Start Screen
+--------------------
 This is an entry point to the game for the users, from here the users will be presented with the following options:  
 - Start: this will transition to the character selection screen
 - Credits: this will show the people who worked on the game
@@ -26,6 +27,6 @@ The actual game where you will be fighting. There are 90 sec to each fight. The 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/GameScene.png)
 
 4. Ending Screen
------------
+---------------
 - Winner will display: you can replay the game or go back to the main menu from here. 
 ![](https://github.com/lamunedx/CSC4263-ART4240/blob/master/Dance%20Battle/Assets/Doris'%20Sprites/EndScene.png)
