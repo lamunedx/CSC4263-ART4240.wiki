@@ -21,12 +21,13 @@ Controls:
           Block --> Q                   --> L
           UpperCut --> Hold W, Press E  --> Hold up Arrow, Press K
 2. Xbox Controller controls (Arrangement for two player controls)
-         Movement --> Left Joy Stick
-         Jump --> Y
-         Kick --> B
-         Left Punch --> A
-         Right Punch --> X
-         Upper Cut --> Hold Up Direction + A
+
+          Movement --> Left Joy Stick
+          Jump --> Y
+          Kick --> B
+          Left Punch --> A
+          Right Punch --> X
+          Upper Cut --> Hold Up Direction + A
 2. Mechanics
 ---
 * Physics
