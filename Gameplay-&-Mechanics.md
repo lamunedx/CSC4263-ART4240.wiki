@@ -1,5 +1,5 @@
-1. Gameplay 
----
+## 1. Gameplay 
+
 * The concept of the game is that you are given a song with a certain beat per minute (BPM) and that you have to put in your fighting moves at those inputs. You can move and block at any time. 
 * You and the enemy both have a health bar and can be damaged by each other depending on whether or not your moves connect.  
 
@@ -28,8 +28,8 @@ Controls:
           Left Punch --> A
           Right Punch --> X
           Upper Cut --> Hold Up Direction + A
-2. Mechanics
----
+## 2. Mechanics
+
 * Physics
 Players have punch collider and kick colliders as capsule colliders in Unity. Tuning animations and player controls was a hard task.  
 
@@ -52,14 +52,16 @@ In the game controller, we have created animation for every move and then we att
 * Enemies
 * Actions
 
-3. Screen Flow
----
+## 3. Screen Flow
+
 Main Menu >> Character selection screen >> resume >> Play >>  Game Over screen 
 
-4. Replaying & Saving
----
-5. Finishing the Game
---
+## 4. Replaying & Saving
+
+You are able to replay after you defeat the enermy and go back to main menu to change characters or rematch with the current enermy. 
+
+## 5. Finishing the Game
+
 
 
 
